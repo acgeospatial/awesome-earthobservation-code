@@ -396,6 +396,7 @@ Books! [Geospatial R Books](https://www.bigbookofr.com/geospatial.html) - some `
 
 #### AI - LLM's - Copilots - GeoAI
 - [Earth-Copilot](https://github.com/microsoft/Earth-Copilot/) - An AI powered geospatial application that allows you to explore and visualize Earth science data using natural language. 
+- [Open-Meteo Climate and Solar Energy MCP](https://github.com/theluckystrike/open-meteo-climate-solar-energy-mcp) - Remote MCP server for live solar irradiance, weather forecasts, air quality, ERA5 historical climate, and wind energy data.
 
 
 ## GDAL of course
