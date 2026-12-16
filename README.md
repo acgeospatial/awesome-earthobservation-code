@@ -521,6 +521,7 @@ Best to start here [Awesome_GEE](https://github.com/giswqs/Awesome-GEE) - A cura
 - [satio-pc](https://github.com/dzanaga/satio-pc) - Compute Sentinel features on Planetary Computer `Python`
 - [gmv planetary computer S2 alerts](https://github.com/globalmangrovewatch/gmw_planetary_computer_s2_alerts) - Repo with the code producing the GMW alerts using the Microsoft Planetary Computer `Python`
 - [hottest panchayats kerala](https://github.com/shijithpk/hottest-panchayats-kerala) - Figuring out what the hottest villages in Kerala are with the help of Microsoft's Planetary Computer. `Python` 
+- [dubai coastline](https://github.com/taza-ae/dubai-coastline) - Annual shorelines of Dubai since 1984 from Landsat and Sentinel-2 scenes read from the Planetary Computer, with per-island land-added figures and the build script. `Python`
 
 ## QGIS and Grass
 
