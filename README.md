@@ -396,6 +396,7 @@ Books! [Geospatial R Books](https://www.bigbookofr.com/geospatial.html) - some `
 
 #### AI - LLM's - Copilots - GeoAI
 - [Earth-Copilot](https://github.com/microsoft/Earth-Copilot/) - An AI powered geospatial application that allows you to explore and visualize Earth science data using natural language. 
+- [GISKnife](https://github.com/reed-soul/gisknife) - Local-first dual-engine GIS CLI and 6 GeoAI Agent Skills including zero-account Sentinel-2 Earth Search STAC scripts with automatic Baseline 04.00 offset checks, spectral indices, and drone object detection QA.
 
 
 ## GDAL of course
