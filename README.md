@@ -548,6 +548,7 @@ These are `Python` resources. Please see [R resources](#resources-for-r) for inf
 - [eumetsat](https://github.com/openclimatefix/eumetsat) - Tools for downloading and processing satellite images from EUMETSAT
 - [coda_eumetsat](https://github.com/nicolaerosca/coda_eumetsat) - Coda Eumetsat (coda.eumetsat.int) client for downloading data
 - [ai4eo-forecast](https://gitlab.com/Pablo-DBG/ai4eo-forecast) - Developing an open source library to compare Earth Observation and weather forecast services with the actual measurements and assess the accuracy of the forescast `Python`
+- [OroFlow-3km](https://github.com/Divi19/Oro_Flow) - Lightweight (73.3M) pure-PyTorch terrain-aware Residual Rectified Flow for 25 km ERA5 to 3 km HRRR weather downscaling, with open weights on [Hugging Face](https://huggingface.co/Divi19/oroflow-3km), a 5-year [dataset](https://huggingface.co/datasets/Divi19/oroflow-era5-hrrr-3km), and a live [ZeroGPU demo](https://huggingface.co/spaces/Divi19/OroFlow-3km) `Python`
 
 ### EUMETlab
 
