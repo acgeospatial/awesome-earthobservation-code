@@ -392,6 +392,7 @@ Books! [Geospatial R Books](https://www.bigbookofr.com/geospatial.html) - some `
 
 #### Labelling
 - [satellite-imagery-labeling-tool](https://github.com/microsoft/satellite-imagery-labeling-tool) - This is a lightweight web-interface for creating and sharing vector annotations over satellite/aerial imagery scenes.
+- [How to outsource geospatial annotations](https://groundsetdata.com/guides/outsource-geospatial-annotation) - A guide to labeling aerial, drone and satellite imagery, covering image tiles, overhead labels, coordinates and delivery checks.
 
 
 #### AI - LLM's - Copilots - GeoAI
