@@ -155,6 +155,7 @@ This section full of great code and projects related to processing optical satel
 - [LandSurfaceClustering](https://github.com/lhalloran/LandSurfaceClustering) - Land surface classification using remote sensing data with unsupervised machine learning (k-means) `Python`
 - [tifviewer](https://github.com/nkeikon/tifviewer) - A simple GeoTIFF viewer for the command line `Python`
 - [MTG FRP Fire Progression](https://github.com/PedroVenancio/mtg-frp-fire-progression) - `Python` script for creating hourly and cumulative fire progression polygons from MTG (Meteosat Third Generation) FRP (Fire Radiative Power) data, with calibration against reference burned areas and fire intensity estimation 
+- [Satellite time series recipes](https://github.com/beisekenovnail/satellite-time-series-recipes) - Short answers to common problems with Sentinel-2, Landsat and MODIS time series (offsets, clouds, tides, sensor changes, trend tests), using Planetary Computer `Python` [website](https://beisekenovnail.github.io/satellite-time-series-recipes/)
 
 ### Cloud Native Geospatial
 - [aws-sat-api-py](https://github.com/RemotePixel/remotepixel-api) - Process Satellite data using AWS Lambda functions
